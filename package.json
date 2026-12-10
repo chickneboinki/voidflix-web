@@ -1,0 +1,10 @@
+{
+  "name": "voidflix-web",
+  "version": "1.4.9",
+  "private": true,
+  "description": "Voidflix web remake — static streaming frontend (movies, TV, anime, live TV, sports, emulation)",
+  "scripts": {
+    "start": "npx serve -s . -l 3000",
+    "dev": "npx serve -s . -l 3000"
+  }
+}
